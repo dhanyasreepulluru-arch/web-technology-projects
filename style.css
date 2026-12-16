@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: grid;
+    place-items: center;
+}
+
+.game-card {
+    width: 90%;
+    max-width: 430px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #5b45a5;
+}
+
+p {
+    font-size: 16px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #6548b5;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background-color: #402b85;
+}
+
+#message {
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.low {
+    color: blue;
+    background-color: #dceeff;
+}
+
+.high {
+    color: red;
+    background-color: #ffe0e0;
+}
+
+.correct {
+    color: green;
+    background-color: #dcffdc;
+}
+
+#guesses {
+    list-style-type: none;
+    padding: 0;
+}
+
+#guesses li {
+    display: inline-block;
+    background-color: #eee8ff;
+    padding: 8px 12px;
+    margin: 4px;
+    border-radius: 5px;
+}
+
+.shake {
+    animation: shake 0.3s;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
